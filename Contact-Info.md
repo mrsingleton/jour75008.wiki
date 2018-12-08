@@ -9,7 +9,7 @@ This class will make heavy use of a private Slack channel.
 
 |Name|URL|Invite Link|
 |:--|:--|:--|
-|Interactive Fall 18|[jour71105.slack.com](https://jour71105.slack.com)|[join.slack.com...](https://join.slack.com/t/jour71105/shared_invite/enQtNDI0OTY1ODE2OTM0LWFkYzQ3ZjI3NWMwOGVhZjc1OTFiYmVkNjY0OTEwNjY0MmEwMTA1YzQ5ZDdlZDM0NWIzMDJmOGNjNWE5MTRiOGU)|
+|Social Data Spring 19|[jour75008.slack.com](https://jour71105.slack.com)|[join.slack.com...](https://join.slack.com/t/jour75008/shared_invite/enQtNDI0OTY1ODE2OTM0LWFkYzQ3ZjI3NWMwOGVhZjc1OTFiYmVkNjY0OTEwNjY0MmEwMTA1YzQ5ZDdlZDM0NWIzMDJmOGNjNWE5MTRiOGU)|
 
 ## Text
 To call or text me, use 347-385-4615.
