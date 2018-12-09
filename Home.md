@@ -1,6 +1,8 @@
 ## Welcome to the jour75008 course information site
 __This course covers methods of data-driven journalism and tools for empirical storytelling. Students gather data, clean data, analyze data and present data in multimedia formats.__
 
+Above all the technical components, however, this Data Skills course will help you work with data about and for your community. You will produce stories that your audience wants.
+
 ### You will
 - Identify newsworthy datasets
 - Conduct data interviews
@@ -20,5 +22,3 @@ __This course covers methods of data-driven journalism and tools for empirical s
 - Maintain data logs
 - Report news
 - Prepare work to be published online
-
-Above all the technical components, however, this Data Skills course will help you work with data about and for your community. You will produce stories that your audience wants.
